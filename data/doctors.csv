@@ -1,0 +1,26 @@
+id,first_name,last_name,specialty,phone,email
+1,Anika,Sen,Cardiology,9000001001,anika.sen@example.com
+2,Rahul,Chandra,Neurology,9000001002,rahul.chandra@example.com
+3,Meera,Raman,General Medicine,9000001003,meera.raman@example.com
+4,Arvind,Krishnan,Orthopedics,9000001004,arvind.krishnan@example.com
+5,Nandini,Rao,Pediatrics,9000001005,nandini.rao@example.com
+6,Sanjay,Pillai,Oncology,9000001006,sanjay.pillai@example.com
+7,Pooja,Malik,Dermatology,9000001007,pooja.malik@example.com
+8,Vikram,Singh,Emergency Medicine,9000001008,vikram.singh@example.com
+9,Neha,Bhat,Gastroenterology,9000001009,neha.bhat@example.com
+10,Karan,Shah,Endocrinology,9000001010,karan.shah@example.com
+11,Ritu,Kapoor,Pulmonology,9000001011,ritu.kapoor@example.com
+12,Imran,Qureshi,Nephrology,9000001012,imran.qureshi@example.com
+13,Sakshi,Arora,Obstetrics,9000001013,sakshi.arora@example.com
+14,Rajesh,Nair,Urology,9000001014,rajesh.nair@example.com
+15,Shalini,Menon,Psychiatry,9000001015,shalini.menon@example.com
+16,Manoj,Gupta,Radiology,9000001016,manoj.gupta@example.com
+17,Kriti,Jain,Ophthalmology,9000001017,kriti.jain@example.com
+18,Abhishek,Das,ENT,9000001018,abhishek.das@example.com
+19,Anjali,Thakur,Rheumatology,9000001019,anjali.thakur@example.com
+20,Varun,Khurana,Anesthesiology,9000001020,varun.khurana@example.com
+21,Deepika,Mishra,Hematology,9000001021,deepika.mishra@example.com
+22,Amit,Kumar,Cardiothoracic Surgery,9000001022,amit.kumar@example.com
+23,Lavanya,Iyer,Plastic Surgery,9000001023,lavanya.iyer@example.com
+24,Harish,Reddy,Internal Medicine,9000001024,harish.reddy@example.com
+25,Zoya,Siddiqui,Family Medicine,9000001025,zoya.siddiqui@example.com

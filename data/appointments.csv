@@ -1,0 +1,26 @@
+id,patient_id,doctor_id,appointment_date,appointment_time,status,reason
+1,1,3,2026-12-16,09:00,Scheduled,Routine health check
+2,2,1,2026-12-16,09:30,Confirmed,Chest pain evaluation
+3,3,4,2026-12-16,10:00,Completed,Knee pain review
+4,4,2,2026-12-16,10:30,Confirmed,Headache consultation
+5,5,7,2026-12-16,11:00,Scheduled,Skin allergy
+6,6,5,2026-12-16,11:30,Confirmed,Child vaccination
+7,7,6,2026-12-16,12:00,Scheduled,Cancer screening
+8,8,8,2026-12-16,14:00,Completed,Emergency follow-up
+9,9,9,2026-12-17,09:15,Confirmed,Acidity and digestion
+10,10,10,2026-12-17,09:45,Scheduled,Diabetes review
+11,11,11,2026-12-17,10:15,Completed,Respiratory symptoms
+12,12,12,2026-12-17,10:45,Confirmed,Renal function test
+13,13,13,2026-12-17,11:15,Cancelled,Prenatal consultation
+14,14,14,2026-12-17,11:45,Scheduled,Urinary discomfort
+15,15,15,2026-12-17,12:15,Confirmed,Stress and anxiety
+16,16,16,2026-12-18,09:00,Completed,Diagnostic imaging
+17,17,17,2026-12-18,09:30,Scheduled,Eye examination
+18,18,18,2026-12-18,10:00,Confirmed,ENT infection
+19,19,19,2026-12-18,10:30,Completed,Joint pain assessment
+20,20,20,2026-12-18,11:00,Scheduled,Preoperative assessment
+21,21,21,2026-12-18,11:30,Confirmed,Blood disorder review
+22,22,22,2026-12-18,12:00,Completed,Cardiac surgery follow-up
+23,23,23,2026-12-19,09:15,Cancelled,Scar revision consultation
+24,24,24,2026-12-19,09:45,Confirmed,Fever and fatigue
+25,25,25,2026-12-19,10:15,Scheduled,Annual family medicine exam
